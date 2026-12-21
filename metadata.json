@@ -1,0 +1,6 @@
+{
+  "name": "CreaseCut Studio",
+  "description": "Live cricket broadcast video editor with real-time scorebug overlays, instant replay speed control, ball-tracking arcs, and HD video export.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
